@@ -3,6 +3,6 @@ description: "Display blocks inside Barrels, Cauldrons, Composters and Hoppers"
 author: Yoav TC
 
 data_pack:
-  pack_format: 121
+  pack_format: 129
   load:
     - src
